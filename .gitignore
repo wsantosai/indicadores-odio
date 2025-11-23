@@ -1,0 +1,5 @@
+*.csv
+
+.claude/
+
+.DS_Store

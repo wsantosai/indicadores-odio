@@ -1,0 +1,22 @@
+# Core NLP and Data Processing
+spacy>=3.8.0
+pandas>=2.3.0
+numpy>=2.3.0
+
+# Visualization
+matplotlib>=3.10.0
+seaborn
+
+# Machine Learning
+scikit-learn
+scipy
+
+# Jupyter Environment
+jupyter
+ipykernel
+ipywidgets
+
+# Progress Bars
+tqdm
+
+# Spanish Language Model (install separately with: python -m spacy download es_core_news_md)
